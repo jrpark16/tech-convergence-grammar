@@ -1,0 +1,20 @@
+{
+ "cutoff": 2017,
+ "validation_window": [
+  2018,
+  2020
+ ],
+ "test_window": [
+  2021,
+  2023
+ ],
+ "n_nodes": 10529,
+ "n_train_pairs": 2090510,
+ "n_unlinked_pairs": 53334146,
+ "n_val_pos": 22704,
+ "n_test_pos": 15526,
+ "n_candidates_protocol": 53311442,
+ "base_rate_test_window": 0.00020453395351789584,
+ "n_realised_6yr": 55083,
+ "base_rate_6yr": 0.0010327905128545605
+}

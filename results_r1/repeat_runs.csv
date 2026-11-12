@@ -1,0 +1,11 @@
+domain,seed,rep,auc_rand,auc_deg
+displays,42,1,0.8143,0.7498
+displays,42,2,0.8071,0.7515
+displays,43,1,0.8165,0.7651
+displays,43,2,0.8281,0.7649
+displays,44,1,0.8184,0.7690
+displays,44,2,0.8255,0.7753
+displays,45,1,0.8342,0.7737
+displays,45,2,0.8441,0.7704
+displays,46,1,0.8114,0.7822
+displays,46,2,0.8152,0.7759

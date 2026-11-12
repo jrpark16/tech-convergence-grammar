@@ -1,0 +1,12 @@
+held_out,n_graphs,min_edges,total_edges
+semiconductor_devices,10,13130,517670
+displays,10,13470,546769
+wired_transmission,10,20305,561779
+general_computing,10,11113,536856
+biopharmaceuticals,10,12917,449145
+genetic_engineering,10,13565,522976
+polymer_materials,10,13422,348270
+optics_photonics,10,12948,504616
+secondary_batteries,10,13263,517988
+medical_devices,10,11875,515196
+drilling_mining,10,13516,556275

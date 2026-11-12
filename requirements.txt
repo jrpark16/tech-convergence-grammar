@@ -6,3 +6,5 @@ networkx>=3.2
 matplotlib>=3.8
 torch>=2.1
 pyarrow>=14.0
+# only for scripts/revision/r1_text_benchmark.py (CPC-title embeddings)
+sentence-transformers>=5.2

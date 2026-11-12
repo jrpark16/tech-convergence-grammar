@@ -1,0 +1,14 @@
+{
+ "cutoff": 2017,
+ "n_unlinked_pairs": 53334146,
+ "n_reaching_support3_in_validation_window": 22704,
+ "n_candidates": 53311442,
+ "n_positives": 10904,
+ "n_test_positives_of_split": 15526,
+ "n_test_positives_already_realised_in_validation": 4622,
+ "base_rate": 0.00020453395351789584,
+ "n_realised_6yr": 55083,
+ "base_rate_6yr": 0.0010327905128545605,
+ "n_neg_rand": 10904,
+ "n_neg_deg": 10904
+}

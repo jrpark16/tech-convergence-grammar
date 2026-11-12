@@ -1,0 +1,21 @@
+src,dst,weight,title_src,title_dst
+B65G35,H02P25,3,Mechanical conveyors not otherwise provided for,Arrangements or methods for the control of AC motors characterised by the kind of AC motor or by structural details
+B05B15,F04B15,6,Details of spraying plant or spraying apparatus not otherwise provided for; Accessories,"Pumps adapted to handle specific fluids, e.g. by selection of specific materials for pumps or pump parts"
+H01R33,H02J2105,4,"Coupling devices specially adapted for supporting apparatus and having one part acting as a holder providing support and electrical connection via a counterpart which is structurally associated with the apparatus, e.g. lamp holders; Separate parts thereof",Networks for supplying or distributing electric power characterised by their spatial reach or by the load
+B60R16,G16H40,3,"Electric or fluid circuits specially adapted for vehicles and not otherwise provided for; Arrangement of elements of electric or fluid circuits specially adapted for vehicles and not otherwise provided for {(devices for protecting vehicle occupants in case of accidents B60R21/00; safety belts B60R22/00; central door locking E05B49/00, E05B77/50)}",ICT specially adapted for the management or administration of healthcare resources or facilities; ICT specially adapted for the management or operation of medical equipment or devices
+C07C31,G01N2030,4,Saturated compounds having hydroxy or O-metal groups bound to acyclic carbon atoms,
+G08C17,H01H23,3,Arrangements for transmitting signals characterised by the use of a wireless electrical link,"Tumbler or rocker switches, i.e. switches characterised by being operated by rocking an operating member in the form of a rocker button"
+B32B2255,G09F9,18,Coating on the layer surface,Indicating arrangements for variable information in which the information is built-up on a support by selection or combination of individual elements (in which the variable information is permanently attached to a movable support G09F11/00; abacus G06C1/00; slide-rules G06G1/00)
+G06N20,H04M2242,11,Machine learning,Special services or facilities
+G06T19,H04M11,4,Manipulating three-dimensional [3D] models or images for computer graphics,Telephonic communication systems specially adapted for combination with other electrical systems
+B25J19,Y02B20,4,"Accessories fitted to manipulators, e.g. for monitoring, for viewing; Safety devices combined with or specially adapted for use in connection with manipulators (safety-devices in general F16P; protection against radiation in general G21F)","Energy efficient lighting technologies, e.g. halogen lamps or gas discharge lamps"
+B22F2301,H01L2924,10,Metallic composition of the powder or its coating,
+A47J43,A47L2601,3,"Implements for preparing or holding food, not provided for in other groups of this subclass",Washing methods characterised by the use of a particular treatment
+A61B17,G06N5,3,"Surgical instruments, devices or methods (A61B18/00 takes precedence; dental tools A61C3/00; eye surgery A61F9/007; ear surgery A61F11/20)",Computing arrangements using knowledge-based models
+F01N2900,Y02T90,5,Details of electrical control or of the monitoring of the exhaust gas treating apparatus,Enabling technologies or technologies with a potential or indirect contribution to GHG emissions mitigation
+H02M1,H04Q2209,3,Details of apparatus for conversion,Arrangements in telecontrol or telemetry systems
+A63B2069,G02B2027,4,,
+C23C18,G01N2021,4,"Chemical coating by decomposition of either liquid compounds or solutions of the coating forming compounds, without leaving reaction products of surface material in the coating; Contact plating",
+G07C2205,H04M2207,3,Indexing scheme relating to group G07C5/00,"Type of exchange or network, i.e. telephonic medium, in which the telephonic communication takes place"
+A44C5,H10K2102,3,Bracelets; Wrist-watch straps; Fastenings for bracelets or wrist-watch straps {(settings for holding gems or the like A44C17/02; devices for putting-on or pulling-off bracelets A47G25/901)},Constructional details relating to the organic devices covered by this subclass
+B29K2027,G02B27,3,Use of polyvinylhalogenides {or derivatives thereof} as moulding material,"Optical systems or apparatus not provided for by any of the groups G02B1/00 - G02B26/00, G02B30/00"
