@@ -1,8 +1,9 @@
-# Transferable structural regularities in technological convergence
+# Transferable structural regularities in technological convergence forecasting across domains with an identity-free graph model
 
 Code accompanying the manuscript *"Transferable structural regularities in
-technological convergence"* (Jungryeol Park, ETRI), first submitted under the
-title *"A universal grammar of technological convergence"*. The pipeline pre-trains an
+technological convergence forecasting across domains with an identity-free graph
+model"* (Jungryeol Park, ETRI), first submitted under the title *"A universal
+grammar of technological convergence"*. The pipeline pre-trains an
 identity-free graph model on USPTO co-classification networks and
 measures its transfer, without retraining, across technology domains, historical
 eras, classification systems, patent jurisdictions, the scientific
@@ -145,8 +146,16 @@ python scripts/revision/r1_filing_years.py        # granted patents by filing ye
 python scripts/revision/r1_prospective_analysis.py
 python scripts/revision/r1_operationalization.py  # persistence of new co-classifications
 python scripts/revision/r1_controls.py            # extended SNAP controls + network property table
+python scripts/revision/r1_office_properties.py   # properties of the patent-office networks; science network at its own cutoff; recurrence of the full network
+python scripts/revision/r1_residual_overlap.py    # overlap that remains after the patent purge
+python scripts/revision/r1_clustering_ties.py     # share of nodes with zero clustering in every transfer target
 python scripts/revision/r1_figures.py
 ```
+
+`results_r1/network_properties_office.csv` supersedes two entries of
+`results_r1/network_properties.csv`: the row of the science network, which is
+split at cutoff 2018 (validation 2019-2020, test 2021-2023), and the recurrence
+of the full main-group network.
 
 Domain network directories are named `dom_<label>` with the labels of
 `r1_common.DOMAINS`; purged networks are written to

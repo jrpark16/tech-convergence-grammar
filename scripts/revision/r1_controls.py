@@ -39,7 +39,7 @@ SETS = {
     "mathoverflow": {"file": "sx-mathoverflow.txt.gz", "sep": " ", "cols": (0, 1, 2), "bins": None,
                      "cut": 2013, "val_until": 2014, "test_until": 2016},
     # the e-mail network saturates within its first months, so the cutoff is placed at
-    # one quarter of the span (weekly periods) to leave enough first-time pairs for testing
+    # one quarter of the span (52 equal periods) to leave enough first-time pairs for testing
     "email_eu": {"file": "email-Eu-core-temporal.txt.gz", "sep": " ", "cols": (0, 1, 2), "bins": 52,
                  "cut": 13, "val_until": 26, "test_until": 52},
     "askubuntu": {"file": "sx-askubuntu.txt.gz", "sep": " ", "cols": (0, 1, 2), "bins": None,
@@ -93,13 +93,15 @@ def main():
         g = load_domain(GRAPHS, f"dom_{lab}")
         e = pd.read_csv(os.path.join(GRAPHS, lab, "edges_yearly.csv"))
         props.append(properties(f"patent:{lab}", g, e, 2012, 2015, 2018))
-    for lab in ("full_cpc_v2", "full_subclass_v2", "openalex_concepts"):
+    # cutoff, end of validation, end of test: the science network is split at 2018 (openalex_transfer.py)
+    for lab, win in (("full_cpc_v2", (2012, 2015, 2018)), ("full_subclass_v2", (2012, 2015, 2018)),
+                     ("openalex_concepts", (2018, 2020, 2023))):
         d = os.path.join(GRAPHS, lab)
         if os.path.isdir(d):
             g = load_domain(GRAPHS, lab)
             ep = os.path.join(d, "edges_yearly.csv")
             e = pd.read_csv(ep) if os.path.exists(ep) else None
-            props.append(properties(lab, g, e, 2012, 2015, 2018))
+            props.append(properties(lab, g, e, *win))
 
     graphs, cfgs = {}, {}
     for name, cfg in SETS.items():

@@ -4,7 +4,7 @@ Robustness of transfer to a broad definition of ICT.
 r1_lodo.py removes the classes G06 and H04 from pre-training (LODO_NOICT).
 ICT in a broad sense also covers information storage, basic electronic
 circuitry, audio-visual technology, ICT for specific application fields and
-semiconductors. This script uses the electrical-engineering fields 3 to 8
+semiconductors. This script uses the electrical-engineering fields 2 to 8
 of the WIPO technology concordance (Schmoch, 2008), at CPC class or
 subclass level:
 
